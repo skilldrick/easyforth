@@ -14,7 +14,7 @@ This small ebook is here to teach you a programming language called Forth. Forth
 language unlike most others. It's not functional _or_ object oriented, it doesn't
 have type-checking, and it basically has zero syntax. It was written in the 70s, but
 is still used today for
-[certain applications](http://www.forth.com/resources/apps/more-applications.html).
+[certain applications](https://www.forth.com/resources/forth-apps/).
 
 Why would you want to learn such an odd language? Every new programming
 language you learn helps you think about problems in new ways. Forth is very
